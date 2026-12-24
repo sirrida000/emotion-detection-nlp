@@ -30,5 +30,3 @@ streamlit run app.py
 ## Tools
 Python, pandas, NLTK, scikit-learn, Streamlit
 
-## Credit
-Built while learning from the NLP tutorial by Sheryians AI School.
