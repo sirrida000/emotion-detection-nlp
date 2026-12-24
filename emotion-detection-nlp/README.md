@@ -12,9 +12,9 @@ A beginner NLP project that predicts the emotion of a sentence.
 
 | Model | Accuracy |
 |---|---|
-| Bag of Words + Naive Bayes | add score |
-| TF-IDF + Naive Bayes | add score |
-| TF-IDF + Logistic Regression | add score |
+| Bag of Words + Naive Bayes | 76% |
+| TF-IDF + Naive Bayes | 66% |
+| TF-IDF + Logistic Regression | 84% |
 
 ## How to run
 ```
